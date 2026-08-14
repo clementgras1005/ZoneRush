@@ -1,0 +1,15 @@
+name: ZoneRush
+version: 1.0
+main: fr.cleme.zonerush.ZoneRush
+author: cleme
+description: Mini-jeu ZoneRush pour serveur Bukkit 1.6.4
+
+commands:
+  zone:
+    description: Commandes du mini-jeu ZoneRush
+    usage: /zone <create|remove|list|where|score|top>
+
+permissions:
+  zonerush.admin:
+    description: Creation et suppression de zones
+    default: op

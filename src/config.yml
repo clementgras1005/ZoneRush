@@ -1,0 +1,25 @@
+# Reglages du plugin ZoneRush
+# Rien de chiffre ne doit etre en dur dans le code : tout passe par ce fichier.
+
+zone:
+  # rayon utilise quand /zone create ne precise pas de rayon
+  rayon-defaut: 10
+
+# points gagnes par bloc casse a l'interieur d'une zone
+# un bloc absent de cette liste ne rapporte rien
+points:
+  STONE: 1
+  COAL_ORE: 3
+  IRON_ORE: 5
+  GOLD_ORE: 10
+  DIAMOND_ORE: 25
+
+manche:
+  duree-secondes: 30
+  intervalle-presence-secondes: 5
+  recompense:
+    - "GOLD_INGOT:5:30"
+    - "DIAMOND:2:15"
+    - "DIAMOND:5:5"
+    - "EMERALD:4:10"
+    - "NETHER_STAR:1:1"

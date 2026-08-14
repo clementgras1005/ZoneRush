@@ -1,0 +1,13 @@
+name: ArenaPl
+version: 1.0
+main: fr.cleme.monplugin.ArenaPl
+
+commands:
+  arena:
+    description: Commande principale de l'arène
+    usage: /arena <start|stop|setspawn>
+
+permissions:
+  arena.admin:
+    description: Autorise à configurer le spawn de l'arene
+    default: op
